@@ -6,14 +6,22 @@ The HE Safety Committee is dedicated to promoting prevention, raising awareness 
 
 The committee takes a strategic approach to all three dimensions of safety: physical, social and psychological. If you have suggestions or recommendations for improving the department's safety culture, please contact one of the HE Safety Committee members listed below.
 
-The HE Safety Committee, as of April 30th, consists of the following people:
+Input staff can bring to the committee:
+- **Concerns about structural or recurring issues** that may affect physical, social or psychological safety or indicate a broader cultural or organisational problem.
+- **Suggestions for preventing and/or improving safety** (physical, social and psychological) within the department or faculty (e.g. a confidential advisor available in support of the department’s new structure), including quick practical improvement for everyday life.
+- **Ideas for improving departmental policies, procedures or ways of working** related to safety (e.g. an update on the composition of hiring committees).
+- **Examples of practices from other departments or organizations** that could be adapted or adopted within HE.
+
+The committee uses the input received to identify priorities, propose initiatives, and provide practical tools and recommendations (e.g. activities during department meetings). Decisions on policy and implementation remain with the MT.
+
+The HE Safety Committee, as of December 2nd, consists of the following people:
 
 | Role | Name |
 |------|------|
-| Lab Manager (Chair) | Wim Uijttewaal |
+| Chair of the HE Safety committee | Elisa Ragno |
+| Lab Manager | Paul Bayle |
 | Department Chair | Tiziana Rossetto |
 | Department Secretary | Elske Bakker |
-| Lab Technician | Arie van der Vlies |
 | Academic Staff Member | Elisa Ragno |
 | Academic Staff Member | Alex Kirichek |
 | Postdoc | Tiantian Zhu |
