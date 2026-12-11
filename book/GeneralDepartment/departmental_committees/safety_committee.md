@@ -18,11 +18,11 @@ The HE Safety Committee, as of December 2nd, consists of the following people:
 
 | Role | Name |
 |------|------|
-| Chair of the HE Safety committee | Elisa Ragno |
+| Academic Staff Member (Chair of the HE Safety committee) | Elisa Ragno |
 | Lab Manager | Paul Bayle |
 | Department Chair | Tiziana Rossetto |
 | Department Secretary | Elske Bakker |
-| Academic Staff Member | Elisa Ragno |
+| Academic Staff Member | Wim Uijttewaal |
 | Academic Staff Member | Alex Kirichek |
 | Postdoc | Tiantian Zhu |
 | Management Assistant | Eefke Copper |
