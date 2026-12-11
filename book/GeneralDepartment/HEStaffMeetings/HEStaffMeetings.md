@@ -10,7 +10,7 @@ The HE Staff Meetings are held every 6 weeks.
 
 | Meeting Date          | Theme         | Presentation     |
 |-----------------------|--------------------|---------------------|
-| Thursday, December 17, 2026    |        |        |
+| Thursday, December 10, 2026    | Department Transition       | [download here](../Appendices/Presentatie_HE_afdelingsoverleg_2026-12-10.pdf)       |
 | Wednesday, November 11, 2026    | Priorities Education Committee       | [download here](../Appendices/Presentatie_HE_afdelingsoverleg_2026-11-11.pdf)       |
 | Tuesday, October 6, 2026    | HE Promotion Policy       | [download here](../Appendices/Presentatie_HE_afdelingsoverleg_2026-10-06.pdf)       |
 | Friday, July 10, 2026    | Outreach Committee       | [download here](../Appendices/Presentatie_HE_afdelingsoverleg_2026-07-10.pdf)       |
